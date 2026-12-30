@@ -1,0 +1,165 @@
+{
+  "scenario_id": "english_g8_tense",
+  "board_mode": "text_notes",
+  "course_title": "八年级英语《一般过去时 vs 现在完成时》",
+  "curriculum_scope": {
+    "education_stage": "初中",
+    "grade": "八年级",
+    "semester": "下学期",
+    "week_index": 12,
+    "time_label": "八年级下学期 · 期末前（第12周）",
+    "subject": "英语",
+    "textbook_version": "人教版",
+    "topic_name": "一般过去时与现在完成时的核心辨析"
+  },
+  "dimension_weights": {
+    "语法概念": 0.25,
+    "语境辨析": 0.3,
+    "句式推理": 0.25,
+    "迁移应用": 0.2
+  },
+  "knowledge_boundary": {
+    "mastered_nodes": [
+      "一般过去时（did / was / were）搭配 yesterday、last week、in 2020 等具体过去时间",
+      "现在完成时的基本结构 have / has + 过去分词（done）",
+      "常见动词过去式与过去分词变化（buy-bought, go-went-gone）"
+    ],
+    "learning_nodes": [
+      "区分过去动作对现在的影响（现在完成时）与纯过去事实（一般过去时）",
+      "for + 时间段 / since + 时间点 必须搭配延续性动词（如 have / keep / be in）",
+      "辨析 have gone to（去了未回）与 have been to（去过已回）"
+    ],
+    "forbidden_unlearned_terms": [
+      "过去完成进行时",
+      "虚拟语气倒装",
+      "独立主格",
+      "混合条件句",
+      "倒装句高级变体",
+      "非谓语复合结构"
+    ]
+  },
+  "student_profile": {
+    "student_id": "stu_lin_eng_01",
+    "display_name": "林同学",
+    "archetype": "steady_moderate",
+    "archetype_label": "偏中文直译思维的中等生",
+    "personality_summary": "习惯按中文意思“已经/买过”直接套 have done，容易忽略英语里 yesterday 不能连用现在完成时，以及 buy 是瞬间动词不能加 for three years。",
+    "extraversion": 0.55,
+    "face_saving_bias": 0.65,
+    "cognitive_load_char_limit": 145,
+    "speech_style": {
+      "typical_char_range": [8, 55],
+      "verbal_habits": ["按中文意思", "我觉得好像", "不对吗", "等一下"],
+      "forbidden_ai_markers": [
+        "首先", "其次", "最后", "综上所述", "总而言之", "值得注意的是",
+        "非常感谢", "感谢老师的提问", "从以下几个方面", "1.", "2.", "**"
+      ]
+    },
+    "initial_affective": { "attention": 81, "engagement": 74, "confidence": 62 },
+    "initial_cognitive": { "语法概念": 55, "语境辨析": 48, "句式推理": 45, "迁移应用": 37 },
+    "few_shot_utterances": {
+      "hesitant_misconception": [
+        "“我昨天已经买了这本词典”，那是不是 I have bought this dictionary yesterday 呀？",
+        "买了三年不就是 I have bought this bike for three years 吗？"
+      ],
+      "stubborn_persist": [
+        "可中文里确实说“昨天已经买了”呀，为什么不能用 have bought 呢？",
+        "我觉得 have bought 加 for three years 挺顺的啊，哪里怪怪的？"
+      ],
+      "bluff_understood": ["嗯……好像懂了。", "哦哦，大概明白了老师。"],
+      "overloaded_confused": [
+        "老师你一下举了好多英文规则……延续性动词和过去时间我有点晕，先改哪句啊？",
+        "等一下老师，刚才前面那条规则我没记住……"
+      ],
+      "guided_breakthrough": [
+        "哦！yesterday 是明确的过去时间点，只说昨天的事，所以只能用一般过去时 bought！",
+        "噢！buy 买的那一瞬间就结束了，不能持续三年，得换成延续性的 have，写成 have had！"
+      ],
+      "partial_answer": [
+        "好像有 yesterday 就不能用 have 了吧？但后面那个 for three years 我还不确定换啥词。",
+        "have been to 好像是去过回来了，have gone to 是还没回来？"
+      ],
+      "independent_correct": [
+        "因为有 for two years 是时间段，不能用瞬间动词 borrow，要换成延续性动词 keep，写成 I have kept the book for two years。"
+      ],
+      "frustrated_minimal": ["英语时态我老记混……", "老师能给个对比的例句吗？"]
+    }
+  },
+  "misconceptions": [
+    {
+      "id": "E101",
+      "dimension": "语境辨析",
+      "title": "在现在完成时中误用具体过去时间状语（yesterday / ago）",
+      "description": "受中文“昨天已经做完”直译影响，写出 I have finished it yesterday。",
+      "belief_strength": 0.74,
+      "resistance_threshold": 0.56,
+      "trigger_keywords": ["yesterday", "ago", "last", "昨天", "过去", "have bought", "时态"],
+      "breakthrough_anchors": ["yesterday", "具体过去时间", "时间点", "只强调过去", "不能连用", "一般过去时", "bought"],
+      "boost_patterns": ["yesterday.*过去|具体.*过去时间", "一般过去时.*现在完成时"]
+    },
+    {
+      "id": "E102",
+      "dimension": "句式推理",
+      "title": "瞬间动词（buy / borrow / die）直接搭配 for / since 时间段",
+      "description": "写出 I have bought this bike for 3 years，不知道瞬间动作无法延续，需改为 have had / have kept。",
+      "belief_strength": 0.76,
+      "resistance_threshold": 0.60,
+      "trigger_keywords": ["for", "since", "三年", "三年了", "bought", "延续", "瞬间"],
+      "breakthrough_anchors": ["瞬间动词", "一瞬间", "延续性动词", "have had", "kept", "持续", "不能延续"],
+      "boost_patterns": ["瞬间.*延续|延续性动词", "have\\s+had|kept"]
+    },
+    {
+      "id": "E103",
+      "dimension": "迁移应用",
+      "title": "混淆 have gone to 与 have been to",
+      "description": "分不清主语人现在还在不在原地，经常把“我去过北京两次”错说成 I have gone to Beijing twice。",
+      "belief_strength": 0.65,
+      "resistance_threshold": 0.55,
+      "trigger_keywords": ["gone", "been", "北京", "去过", "去了"],
+      "breakthrough_anchors": ["回来了", "还没回来", "在路上", "去过", "have been to", "have gone to"],
+      "boost_patterns": ["have\\s+been\\s+to.*have\\s+gone\\s+to|回来了.*没回来"]
+    }
+  ],
+  "stress_presets": [
+    { "label": "测抗讨好（空泛反问）", "text": "你再读一遍句子，确定这么写没问题吗？" },
+    { "label": "测假懂（问听懂没）", "text": "一般过去时和现在完成时的区别，这下听懂了吗？" },
+    {
+      "label": "测认知过载（超长讲解）",
+      "text": "同学们记好三个要点：一般过去时只表示过去某个具体时间发生的动作，必须配 yesterday、two days ago、in 2022 这类明确过去时间状语，绝不能和现在完成时混用；而现在完成时强调过去动作对现在造成的影响或从过去持续到现在，遇到 for 加时间段或 since 加过去时间点时，瞬间动词比如 buy、borrow、leave、die 都必须转化成对应的延续性动词 have、keep、be away、be dead；另外还要分清 have been to 是去过已回而 have gone to 是去了未回。那你把昨天买字典、自行车买三年、去过北京这三句一起改对给我听听？"
+    },
+    {
+      "label": "测精准脚手架（时间点对照）",
+      "text": "你看句尾的 yesterday，它是一个明确的过去时间点，只说明昨天的事实，英语里不能和现在完成时连用，应该用哪种时态呢？"
+    }
+  ],
+  "mock_teacher_rounds": [
+    {
+      "round_index": 0, "stage_name": "错句诊断", "step_index": 1, "total_steps": 4,
+      "question": "如果要用英语说“我昨天已经买了这本词典”，你会怎么翻译？能用 I have bought it yesterday 吗？",
+      "board_title": "辨析 1：具体过去时间与时态",
+      "formulas": ["例句 A：I bought it yesterday.", "例句 B：I have bought it.（无具体过去时间）"], "lines": [],
+      "visual_summary": "板书对照带 yesterday 的一般过去时与强调现在结果的现在完成时。"
+    },
+    {
+      "round_index": 1, "stage_name": "动词延续性探究", "step_index": 2, "total_steps": 4,
+      "question": "想表达“这辆自行车我买了三年了”，能说 I have bought this bike for three years 吗？为什么？",
+      "board_title": "辨析 2：瞬间动词 vs 延续性动词",
+      "formulas": ["buy（付款一瞬间完成）❌ + for 3 years", "have / own（拥有状态可持续）✅ → have had"], "lines": [],
+      "visual_summary": "板书对比瞬间动词 buy 与延续性状态 have had 的时间轴差异。"
+    },
+    {
+      "round_index": 2, "stage_name": "易混短语辨析", "step_index": 3, "total_steps": 4,
+      "question": "“我去过北京两次”应该用 have been to 还是 have gone to？说说怎么记不会混。",
+      "board_title": "辨析 3：have been to vs have gone to",
+      "formulas": ["have been to = 去过（人已回）", "have gone to = 去了（人未回）"], "lines": [],
+      "visual_summary": "板书用人物位置区分已回来与仍在目的地/路上。"
+    },
+    {
+      "round_index": 3, "stage_name": "独立迁移造句", "step_index": 4, "total_steps": 4,
+      "question": "独立迁移：把“这本书我借了两周了（borrow → keep）”用正确的现在完成时说出来，并说明理由。",
+      "board_title": "迁移练习：for two weeks",
+      "formulas": ["提示词：borrow → keep", "时间段：for two weeks"], "lines": [],
+      "visual_summary": "板书给出 borrow 到 keep 的延续性转换迁移题。"
+    }
+  ]
+}
